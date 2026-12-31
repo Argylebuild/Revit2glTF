@@ -353,3 +353,4 @@ MigrationBackup/
 .ionide/
 build/Release2025
 build/Release2026
+/build/
